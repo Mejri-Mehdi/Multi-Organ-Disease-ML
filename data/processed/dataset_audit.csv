@@ -1,0 +1,7 @@
+Dataset,Organ,Task,Rows,Features,Missing Values,Exact Duplicates,Target Distribution
+Heart Disease,Heart,Binary,1190,11,0,272,52.9% Pos / 47.1% Neg
+Liver Disease (ILPD),Liver,Binary,583,10,4,13,71.4% Pos / 28.6% Neg
+Kidney Disease (CKD),Kidney,Binary,400,24,1012,0,62.5% Pos / 37.5% Neg
+Diabetes (Pima),Diabetes,Binary,768,8,0,0,34.9% Pos / 65.1% Neg
+Diabetes (Early-Stage),Diabetes,Binary,520,16,0,269,61.5% Pos / 38.5% Neg
+Skin Disease (Dermatology),Skin,Multiclass,366,34,8,0,"6 classes (min=20, max=112)"

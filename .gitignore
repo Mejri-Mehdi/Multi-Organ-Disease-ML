@@ -1,0 +1,16 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Drafts & raw archives (clean datasets are in data/raw/)
+raw_uploads/
+Projet 2 - Mehdi_Mejri - Heart+Liver .ipynb
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

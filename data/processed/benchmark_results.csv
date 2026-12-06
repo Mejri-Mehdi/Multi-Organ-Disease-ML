@@ -1,0 +1,43 @@
+Dataset,Organ,Model,Paradigm,Accuracy,Precision,Recall,F1-Score,ROC-AUC,AUPRC
+Heart Disease,Heart,Bagging,Bagging,0.875,0.8762,0.902,0.8889,0.9177,0.9189
+Heart Disease,Heart,Random Forest,Bagging,0.8913,0.8868,0.9216,0.9038,0.9277,0.9293
+Heart Disease,Heart,Extra Trees,Bagging,0.8967,0.8879,0.9314,0.9091,0.9377,0.9373
+Heart Disease,Heart,AdaBoost,Boosting,0.8804,0.8922,0.8922,0.8922,0.9195,0.9256
+Heart Disease,Heart,Gradient Boosting,Boosting,0.8967,0.9029,0.9118,0.9073,0.9273,0.9234
+Heart Disease,Heart,XGBoost,Boosting,0.8587,0.88,0.8627,0.8713,0.9122,0.9125
+Heart Disease,Heart,Stacking,Stacking,0.8913,0.8868,0.9216,0.9038,0.932,0.932
+Liver Disease (ILPD),Liver,Bagging,Bagging,0.7281,0.7907,0.8395,0.8144,0.7757,0.8808
+Liver Disease (ILPD),Liver,Random Forest,Bagging,0.7544,0.7978,0.8765,0.8353,0.7952,0.9012
+Liver Disease (ILPD),Liver,Extra Trees,Bagging,0.7281,0.766,0.8889,0.8229,0.7877,0.9089
+Liver Disease (ILPD),Liver,AdaBoost,Boosting,0.7719,0.8767,0.7901,0.8312,0.8105,0.9226
+Liver Disease (ILPD),Liver,Gradient Boosting,Boosting,0.7281,0.7717,0.8765,0.8208,0.7651,0.892
+Liver Disease (ILPD),Liver,XGBoost,Boosting,0.7193,0.7579,0.8889,0.8182,0.7385,0.8842
+Liver Disease (ILPD),Liver,Stacking,Stacking,0.7368,0.7629,0.9136,0.8315,0.7909,0.9118
+Kidney Disease (CKD),Kidney,Bagging,Bagging,0.975,0.98,0.98,0.98,0.9993,0.9996
+Kidney Disease (CKD),Kidney,Random Forest,Bagging,1.0,1.0,1.0,1.0,1.0,1.0
+Kidney Disease (CKD),Kidney,Extra Trees,Bagging,1.0,1.0,1.0,1.0,1.0,1.0
+Kidney Disease (CKD),Kidney,AdaBoost,Boosting,0.9875,1.0,0.98,0.9899,1.0,1.0
+Kidney Disease (CKD),Kidney,Gradient Boosting,Boosting,1.0,1.0,1.0,1.0,1.0,1.0
+Kidney Disease (CKD),Kidney,XGBoost,Boosting,1.0,1.0,1.0,1.0,1.0,1.0
+Kidney Disease (CKD),Kidney,Stacking,Stacking,1.0,1.0,1.0,1.0,1.0,1.0
+Diabetes (Pima),Diabetes,Bagging,Bagging,0.7078,0.5763,0.6296,0.6018,0.8019,0.6859
+Diabetes (Pima),Diabetes,Random Forest,Bagging,0.7143,0.5833,0.6481,0.614,0.8093,0.6727
+Diabetes (Pima),Diabetes,Extra Trees,Bagging,0.7273,0.6034,0.6481,0.625,0.8182,0.6704
+Diabetes (Pima),Diabetes,AdaBoost,Boosting,0.7273,0.5938,0.7037,0.6441,0.8305,0.7168
+Diabetes (Pima),Diabetes,Gradient Boosting,Boosting,0.7143,0.5926,0.5926,0.5926,0.8067,0.6916
+Diabetes (Pima),Diabetes,XGBoost,Boosting,0.7532,0.6379,0.6852,0.6607,0.8104,0.6697
+Diabetes (Pima),Diabetes,Stacking,Stacking,0.7208,0.6,0.6111,0.6055,0.8174,0.6729
+Diabetes (Early-Stage),Diabetes,Bagging,Bagging,0.9904,1.0,0.9844,0.9921,0.9984,0.9991
+Diabetes (Early-Stage),Diabetes,Random Forest,Bagging,0.9904,1.0,0.9844,0.9921,1.0,1.0
+Diabetes (Early-Stage),Diabetes,Extra Trees,Bagging,1.0,1.0,1.0,1.0,1.0,1.0
+Diabetes (Early-Stage),Diabetes,AdaBoost,Boosting,0.9519,1.0,0.9219,0.9593,0.9918,0.9956
+Diabetes (Early-Stage),Diabetes,Gradient Boosting,Boosting,0.9808,1.0,0.9688,0.9841,1.0,1.0
+Diabetes (Early-Stage),Diabetes,XGBoost,Boosting,0.9904,1.0,0.9844,0.9921,1.0,1.0
+Diabetes (Early-Stage),Diabetes,Stacking,Stacking,0.9904,1.0,0.9844,0.9921,1.0,1.0
+Skin Disease (Dermatology),Skin,Bagging,Bagging,0.9459,0.9279,0.9444,0.9324,0.9955,0.9741
+Skin Disease (Dermatology),Skin,Random Forest,Bagging,0.973,0.9694,0.9694,0.9694,0.9977,0.9854
+Skin Disease (Dermatology),Skin,Extra Trees,Bagging,0.9865,0.9848,0.9861,0.9848,0.9988,0.9933
+Skin Disease (Dermatology),Skin,AdaBoost,Boosting,0.7973,0.5618,0.6556,0.5916,0.9549,0.7631
+Skin Disease (Dermatology),Skin,Gradient Boosting,Boosting,0.9324,0.9128,0.9306,0.9181,0.9942,0.977
+Skin Disease (Dermatology),Skin,XGBoost,Boosting,0.9324,0.9045,0.9306,0.9137,0.9951,0.9765
+Skin Disease (Dermatology),Skin,Stacking,Stacking,0.9595,0.9543,0.9583,0.9558,0.9984,0.9904

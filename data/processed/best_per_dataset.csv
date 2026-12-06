@@ -1,0 +1,7 @@
+Dataset,Organ,Model,Paradigm,Accuracy,Precision,Recall,F1-Score,ROC-AUC,AUPRC
+Diabetes (Early-Stage),Diabetes,Extra Trees,Bagging,1.0,1.0,1.0,1.0,1.0,1.0
+Diabetes (Pima),Diabetes,XGBoost,Boosting,0.7532,0.6379,0.6852,0.6607,0.8104,0.6697
+Heart Disease,Heart,Extra Trees,Bagging,0.8967,0.8879,0.9314,0.9091,0.9377,0.9373
+Kidney Disease (CKD),Kidney,Random Forest,Bagging,1.0,1.0,1.0,1.0,1.0,1.0
+Liver Disease (ILPD),Liver,Random Forest,Bagging,0.7544,0.7978,0.8765,0.8353,0.7952,0.9012
+Skin Disease (Dermatology),Skin,Extra Trees,Bagging,0.9865,0.9848,0.9861,0.9848,0.9988,0.9933

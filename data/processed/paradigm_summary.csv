@@ -1,0 +1,4 @@
+Paradigm,Accuracy,Precision,Recall,F1-Score,ROC-AUC,AUPRC
+Bagging,0.8825,0.8684,0.8964,0.8814,0.92,0.9143
+Boosting,0.8679,0.8492,0.8653,0.8548,0.9143,0.9028
+Stacking,0.8831,0.8673,0.8982,0.8814,0.9231,0.9178
